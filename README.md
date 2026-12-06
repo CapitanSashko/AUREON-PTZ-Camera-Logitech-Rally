@@ -6,8 +6,8 @@
   <strong>Desktop UVC PTZ Camera Controller for Logitech Rally &amp; USB PTZ Cameras</strong>
 </p>
 
-<p>
-  <a href="README.md"><strong>English</strong></a> | <a href="[README.uk.md](https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md)">Українська</a>
+<p align="right">
+  <a href="README.md">English</a> | <a href="README.uk.md"><strong>Українська</strong></a>
 </p>
 
 <p>
