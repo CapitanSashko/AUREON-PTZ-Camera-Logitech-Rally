@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  <a href="README.md"><strong>English</strong></a> | <a href="README.uk.md">Українська</a>
+  <a href="README.md"><strong>English</strong></a> | <a href="[README.uk.md](https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md)">Українська</a>
 </p>
 
 <p>
