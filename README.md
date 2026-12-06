@@ -9,11 +9,6 @@
   <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/README.md">English</a> | <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md"><strong>Українська</strong></a>
 </p>
 
-
-<p align="center">
-**English** | [Українська](README.uk.md)
-</p>
-
 <p>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square&logo=windows" alt="Windows" />
   <img src="https://img.shields.io/badge/.NET-8.0%20%2F%20WinForms-512BD4?style=flat-square&logo=dotnet" alt=".NET" />
