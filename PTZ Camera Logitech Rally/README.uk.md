@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>AUREON PTZ Camera</h1>
+<h1>AUREON PTZ Camera Logitech Rally</h1>
 
 <img width="455" height="898" alt="image" src="https://github.com/user-attachments/assets/de202bfc-733b-4958-b217-a7fd33f8ff87" />
 
