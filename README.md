@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md"><strong>English</strong></a> | <a href="README.uk.md">Українська</a>
+**English** | [Українська](https://github.com/CapitanSashko/AUREON-File-Manager/blob/main/Explorer/README.uk.md)
 </p>
 
 <p>
