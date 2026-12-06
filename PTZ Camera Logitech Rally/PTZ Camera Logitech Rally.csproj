@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<RootNamespace>PTZ_Camera_Logitech_Rally</RootNamespace>
+		<AssemblyName>AUREON_PTZ_PRO</AssemblyName>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<ApplicationIcon>icon.ico</ApplicationIcon>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+
+		<!-- Метаданные приложения и автора -->
+		<Product>AUREON PTZ PRO</Product>
+		<Title>AUREON PTZ PRO — USB UVC PTZ Camera Controller</Title>
+		<Description>Desktop PTZ control console for Logitech Rally and UVC-compatible USB cameras</Description>
+		<Authors>CapitanSashko / Oleksandr Echkenko</Authors>
+		<Company>CapitanSashko Company</Company>
+		<Copyright>Copyright © 2026 CapitanSashko / Oleksandr Echkenko</Copyright>
+		<Version>1.0.0</Version>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="icon.ico">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+</Project>
