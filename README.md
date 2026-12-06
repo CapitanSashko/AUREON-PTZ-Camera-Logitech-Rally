@@ -6,8 +6,8 @@
   <strong>Desktop UVC PTZ Camera Controller for Logitech Rally &amp; USB PTZ Cameras</strong>
 </p>
 
-<p align="right">
-  <a href="README.md">English</a> | <a href="README.uk.md"><strong>Українська</strong></a>
+<p align="center">
+  <a href="README.md"><strong>English</strong></a> | <a href="README.uk.md">Українська</a>
 </p>
 
 <p>
