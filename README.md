@@ -3,7 +3,9 @@
 <h1>AUREON PTZ PRO</h1>
 
 <p>
- **English** | [Українська](https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/Explorer/README.uk.md)
+<p align="right">
+  <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/README.md"><strong>English</strong></a> | <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md">Українська</a>
+</p>
 </p>
 
 <p align="center">
