@@ -2,11 +2,11 @@
 
 <h1>AUREON PTZ PRO</h1>
 
-<p>
-<p align="right">
-  <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/README.md"><strong>English</strong></a> | <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md">Українська</a>
+
+<p align="center">
+  <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/README.md">English</a> | <a href="https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/PTZ%20Camera%20Logitech%20Rally/README.uk.md"><strong>Українська</strong></a>
 </p>
-</p>
+
 
 <p align="center">
 **English** | [Українська](README.uk.md)
