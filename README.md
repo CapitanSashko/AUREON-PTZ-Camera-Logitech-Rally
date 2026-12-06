@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-**English** | [Українська](https://github.com/CapitanSashko/AUREON-File-Manager/blob/main/Explorer/README.uk.md)
+**English** | [Українська](README.uk.md)
 </p>
 
 <p>
