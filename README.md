@@ -3,7 +3,7 @@
 <h1>AUREON PTZ PRO</h1>
 
 <p>
-  <strong>Desktop UVC PTZ Camera Controller for Logitech Rally &amp; USB PTZ Cameras</strong>
+ **English** | [Українська](https://github.com/CapitanSashko/AUREON-PTZ-Pro/blob/main/Explorer/README.uk.md)
 </p>
 
 <p align="center">
